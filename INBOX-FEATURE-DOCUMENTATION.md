@@ -6,7 +6,7 @@ This documentation focuses on the frontend implementation of the inbox feature o
 * Users are able to reach out at any time of the day and book slots and are given a confirmation over text i.e this is where conversation takes place in the application
 * Users are able to reach out at any time of the day and are given confirmation over a text i.e it is where conversations take place.
 * The messages are real-time
-* Each message contains:
+Each message contains:
 1. Name - it has the name of the user i.e the one who created the message
 2. The message - this is what is written by the user and sent through the application via the inbox panel
 3. The Date - shows when the message was sent by the user
