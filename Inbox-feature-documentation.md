@@ -1,0 +1,2 @@
+# **INTRODUCTION**
+This documentation focuses on the frontend implementation of the inbox feature of "The Seed". This is a charging mobile application, and the inbox feature proffers a smooth user experience as well as good user interface as users are able to reach out in real time and exchange messages.
