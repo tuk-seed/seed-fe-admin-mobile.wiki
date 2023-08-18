@@ -26,7 +26,7 @@ The interaction flows ought to enable users to create and view messages in the i
 3. The user clicks the inbox icon and the app shifts to the inbox panel
 4. User is able to see the different messages sent, including the names, a snippet of the content of the message, the date the message was sent as well as the specific timestamp the message was delivered
 5. When a user clicks on a message, the whole message is retrieved and he/she can access the entire contents of the message
-6. The message can reply to the message accordingly
+6. The user can reply to the message accordingly
 
 # **Conclusion**
 This documentation focuses on the frontend implementation of the inbox feature of "The Seed". This is a charging mobile application, and the inbox feature proffers a smooth user experience as well as good user interface as users are able to reach out in real time and exchange messages. This inbox feature allows users to book a slot to charge their appliances, for instance, car battery.
