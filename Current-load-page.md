@@ -12,31 +12,4 @@ Remaining charge time till full
 PROGRAM FLOW On clicking the preview of the current load area in the admin page home screen, the full list of devices with all the earlier stated features is clearly visible to the administrator(that is device name, owner, charge percentage, and remaining charge time)
 
 **Sequence Diagram:**
-     +-----------------+             +----------------+
-     |     ADMIN       |             |     SYSTEM     |
-     +-----------------+             +----------------+
-             |                              |
-             |                              |
-             |                              |
-             |      access admin page       |
-             |         home screen          |
-             |----------------------------->|
-             |                              |
-             |                              |
-             |                              |
-             |    display home screen       |
-             |<-----------------------------|
-             |                              |
-             |                              |
-             |                              |
-             |  Click on current load area  |
-             |             preview          |
-             |----------------------------->|
-             |                              |
-             |                              |
-             |                              |
-             |       Display list of        |
-             |       connected devices      |
-             |<-----------------------------|
-             |                              |
-             |                              |
+![sequence diagram](https://github.com/tuk-seed/seed-fe-admin-mobile/assets/96190030/0321f6dc-fd88-47c7-92b3-21445ee55d3e)
